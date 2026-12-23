@@ -1,0 +1,7 @@
+window,regime,n,mean_vrp,hac_se,t_stat,p_value,significant,vix_median_cut
+long_1990,all,9258,4.0115,0.2696,14.8816,0.0,True,17.55
+long_1990,high_vix,4629,4.8723,0.4385,11.1118,0.0,True,17.55
+long_1990,low_vix,4629,3.1507,0.2379,13.2427,0.0,True,17.55
+complete_2011,all,3988,3.4934,0.4461,7.8316,0.0,True,16.44
+complete_2011,high_vix,1994,4.5086,0.6554,6.8795,0.0,True,16.44
+complete_2011,low_vix,1994,2.4783,0.4323,5.7331,0.0,True,16.44

@@ -1,0 +1,5 @@
+strategy,sharpe,sortino,calmar,max_drawdown,mean_payoff,n,psr,dsr
+always_short,0.25,0.2645,0.0807,-20.201,0.1358,133,0.7321,0.6619
+timed_vix,0.1135,0.1196,0.0349,-20.5341,0.0597,133,,
+timed_har,0.0664,0.0699,0.0213,-20.1958,0.0358,133,,
+buy_and_hold,0.7117,0.9964,0.3316,-0.3825,0.0005,2791,,

@@ -1,0 +1,3 @@
+window,history_start,n_oos,r2,rmse,alpha_plus_beta_first_block
+feature_start,2011-01-04,2788,0.3111,8.3385,0.9434
+full_1990,1990-01-03,2788,0.2409,8.7532,0.9898

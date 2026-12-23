@@ -1,0 +1,4 @@
+window,regime,n,mean_vrp,hac_se,t_stat,p_value,significant,vix_median_cut
+nasdaq_2009,all,4325,2.8772,0.4564,6.3038,0.0,True,19.92
+nasdaq_2009,high_vix,2163,3.5987,0.6855,5.2495,0.0,True,19.92
+nasdaq_2009,low_vix,2162,2.1555,0.421,5.1203,0.0,True,19.92
